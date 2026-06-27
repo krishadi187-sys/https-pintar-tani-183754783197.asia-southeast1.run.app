@@ -1,1 +1,0 @@
-# https-pintar-tani-183754783197.asia-southeast1.run.app
